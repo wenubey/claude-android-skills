@@ -9,7 +9,7 @@ case "${1:-on}" in
     b enter
     b clock -e hhmm 1930
     b battery -e level 100 -e plugged false
-    b network -e wifi show -e level 4 -e mobile hide
+    b network -e wifi show -e level 4 -e fully true -e mobile hide   # fully: no "!" (no internet) badge
     b notifications -e visible false
     echo "demo mode on" ;;
   off)
